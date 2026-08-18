@@ -1,66 +1,88 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Development Website</title>
-        <!-- <link rel="stylesheet" type="text/css" href="styles.css">
-        <script>
-            function getHexColor() {
-                let hex = Math.floor(Math.random() * 16777215).toString(16);
-                return hex;
-            }
-
-            document.addEventListener("DOMContentLoaded", () => {
-                const dynamicCardContents = document.querySelectorAll("#dynamic-card-content");
-                dynamicCardContents.forEach(card => {
-                    const randColor = getHexColor();
-                    const randColor2 = getHexColor();
-                    const randColor3 = getHexColor();
-                    const gradStyle = `background-color: #${randColor.padStart(6, '0')}; background-image: linear-gradient(43deg, #${randColor.padStart(6, '0')} 0%, #${randColor2.padStart(6, '0')} 46%, #${randColor3.padStart(6, '0')} 100%);`;
-                    card.style = gradStyle;
-                });
-            });
-        </script> -->
-
+        <link rel="stylesheet" type="text/css" href="styles.css">
+    </head>
+    
     <body>
-        <h1>Development Website</h1>
-        <p style="font-size: large;">Nothing here currently, but I'll occasionally make something to host here for short periods.</p>
-<!-- 
-        <div class="card">
-            <div class="card-content" id="dynamic-card-content">
-            <p class="card-title">Introduction
-            </p><p class="card-para">
-                Hello there!
-                <br> <br>
+        <header class="site-header">
+            <nav class="top-nav">
+                <div class="brand">Your Name</div>
+                <div class="nav-links">
+                    <a href="#about">About</a>
+                    <a href="#interests">Interests</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </nav>
+        </header>
 
-                This area still needs a lot of development, but the intention of
-                this page is to use it to keep both my practice with HTML and 
-                coding good as well as to serve as a place to track and update
-                information about my current projects and recent work.
-                <br> <br>
+        <main>
+            <section class="hero">
+                <div class="hero-text">
+                    <p class="eyebrow">Hello, I'm</p>
+                    <h1>Kenneth (Skye) Ramsey</h1>
+                    <p class="intro-text">I enjoy building creative projects, learning new skills, and turning ideas into useful experiences.</p>
+                    <div class="cta-row">
+                        <a class="button primary" href="#projects">View Projects</a>
+                        <a class="button secondary" href="#contact">Get in Touch</a>
+                    </div>
+                </div>
+            </section>
 
-                Hopefully, this will help get me rolling and keep me working on more things.
-            </p>
-            </div>
-        </div>
+            <section id="about" class="content-section">
+                <h2>About Me</h2>
+                <p>I am a developer and problem-solver with a passion for technology, design, and creating meaningful work. I like building things that are practical, user-friendly, and enjoyable to use.</p>
+            </section>
 
-        <br>
+            <section id="interests" class="content-section">
+                <h2>Interests</h2>
+                <div class="card-grid">
+                    <article class="card">
+                        <h3>Technology</h3>
+                        <p>Exploring software, web development, and modern tools that help people work smarter.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Design</h3>
+                        <p>Creating clean interfaces and thoughtful experiences that feel intuitive and engaging.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Learning</h3>
+                        <p>Always growing my skills, testing new ideas, and finding better ways to solve problems.</p>
+                    </article>
+                </div>
+            </section>
 
-        <div class="card">
-        <div class="card-content">
-            <p class="card-title">General other information or links.
-            </p><a href="https://www.twitch.tv/dragonace_live" class="card-para">Twitch Link</a>
-        </div>
-        </div>
+            <section id="projects" class="content-section">
+                <h2>Projects</h2>
+                <div class="project-list">
+                    <div class="project-item">
+                        <h3>Project One</h3>
+                        <p>A brief summary of a project you built, including the goal, tools used, and the impact it had.</p>
+                    </div>
+                    <div class="project-item">
+                        <h3>Project Two</h3>
+                        <p>Another example of something you created, whether it's a website, app, prototype, or personal experiment.</p>
+                    </div>
+                    <div class="project-item">
+                        <h3>Project Three</h3>
+                        <p>Describe a passion project, coursework example, or collaborative build that reflects your interests and abilities.</p>
+                    </div>
+                </div>
+            </section>
 
-        <br>
-
-        <div class="card" style="width: 300px; margin: 0 auto; text-align: center;"></div>
-        <div class="card-content" id="dynamic-card-content">
-            <p class="card-title">Contributors
-            </p><ul class="card-para">
-            <li>Me</li>
-            </ul>
-        </div>
-        </div> -->
+            <section id="contact" class="content-section contact">
+                <h2>Contact</h2>
+                <p>If you'd like to connect, collaborate, or just say hello, feel free to reach out.</p>
+                <ul>
+                    <li>Email: yourname@example.com</li>
+                    <li>LinkedIn: linkedin.com/in/yourname</li>
+                    <li>GitHub: github.com/yourname</li>
+                </ul>
+            </section>
+        </main>
     </body>
 </html>
